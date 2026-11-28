@@ -1,20 +1,12 @@
-### Hi there, I'm Daniel Montet 👋
+# Hi, I'm Daniel Montet
 
-- I currently work at [Old Mutual SA](https://www.oldmutual.co.ke/) as a Backend Software Developer
-- I'm continuously learning ReactJS, NodeJs, Typescript, Networking, and Databases
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/daniel-montet), [Twitter](https://twitter.com/DanMontet)
+Senior software engineer in Nairobi, Kenya. 6+ years building production backend systems: Node.js APIs, payment integrations (M-Pesa, Paystack, Flutterwave, FlexiPay) and AWS infrastructure, most recently for Old Mutual's insurance products across four African markets (2024–2026).
 
-<!--
-**Daniel-Montet/daniel-montet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Since October 2026 I've been building two products independently:
 
-Here are some ideas to get you started:
+- **Kwikopt** ([kwikopt.com](https://kwikopt.com)): demand forecasting and budget-constrained purchase planning for Shopify merchants (Python, PostgreSQL, OR-Tools). Deployed and in testing on Shopify development stores. The code is private; I'm happy to walk through it.
+- **Fitting Room**: real-time virtual try-on in the browser, built on Google's pretrained MediaPipe pose model (TypeScript, WebGL).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to remote backend, platform and applied AI roles that can hire from Kenya.
+
+[LinkedIn](https://www.linkedin.com/in/daniel-montet) · dannymkubwa@gmail.com
